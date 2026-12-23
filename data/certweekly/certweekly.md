@@ -22,7 +22,3 @@ Paid, with a free first report. Starter $39/month (1 active project), Pro $79/mo
 - Free WH-347 filler: <https://certweekly.com/free-wh-347-form>
 
 License: Proprietary.
-
-## Listed in
-
-- [Awesome Payroll](https://payroll.ever.works/item/certweekly)
