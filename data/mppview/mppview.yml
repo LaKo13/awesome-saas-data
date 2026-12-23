@@ -1,0 +1,12 @@
+name: "MPPView"
+description: "Browser viewer for Microsoft Project .mpp and Primavera .xer files with a Gantt chart, task grid and critical path, for people who receive schedules but do not own Project. Works on Mac."
+source_url: "https://mppview.com/"
+category: "Project Management"
+tags:
+  - "project-management"
+  - "freemium"
+  - "free-plan"
+  - "smb"
+icon_url: "https://mppview.com/favicon-32.png"
+markdown: "## Overview\n\nMPPView opens Microsoft Project schedules in a browser tab, so a .mpp file can be read on a Mac, a Chromebook or a phone without a Project licence. It also reads .mpt, .mpx, .xml and Primavera P6 .xer files.\n\n## Features\n\n- Gantt chart with dependency arrows, collapsible summary tasks and day, week or month zoom\n- Task grid with WBS, durations, start and finish dates, % complete and resources\n- Critical path highlighting and baseline bars that show slippage\n- Exports to Excel, PDF, CSV and MS Project XML\n- Password-protected read-only share links for clients and subcontractors\n- Uploaded files are parsed in memory and deleted\n\n## Pricing\n\nFreemium. Viewing is free with no sign-up. Pro is $9/month or $79/year and adds unwatermarked exports and share links. Team is $29/month for up to 5 people.\n\n## Links\n\n- Website: <https://mppview.com/>\n- Pricing: <https://mppview.com/pricing>\n\nLicense: Proprietary.\n"
+updated_at: "2026-12-23 08:29"
