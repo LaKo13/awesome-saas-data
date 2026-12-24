@@ -1,0 +1,11 @@
+name: "RemoveBGVideo"
+description: "RemoveBGVideo removes the background from MP4, MOV and WebM videos in the browser, without a green screen, and exports transparent video. Previews are included; exports use one-time credits, from $12 for 3 minutes of video."
+source_url: "https://removebgvideo.com/"
+category: "Creator Tools"
+tags:
+  - "ai-powered"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/removebgvideo.com.ico"
+markdown: "## Overview\n\nRemoveBGVideo is a browser tool that cuts people, pets and products out of a video without a green screen. It takes MP4, MOV and WebM files and exports WebM, MOV, a PNG sequence, GIF or WebP with a transparent background, up to 4K. A solid color or an image can replace the background. Batch processing and an API are available.\n\nUsers can preview a result before paying. Credits are bought once, without a subscription: $12 for 3 minutes of video, $35 for 10, $89 for 30 and $299 for 120.\n\n## Links\n\n- Website: <https://removebgvideo.com/>\n- Pricing: <https://removebgvideo.com/pricing>\n"
+updated_at: "2026-12-24 09:29"
