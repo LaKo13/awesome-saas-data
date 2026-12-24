@@ -1,0 +1,11 @@
+name: "Vynoa"
+description: "Vynoa is a browser workspace for making videos and images with models from several companies, among them Seedance, Kling, Veo and Wan. It also has ready-made effects and a faceless video tool. Paid plans start at $9.99 a month, billed yearly."
+source_url: "https://vynoa.ai/"
+category: "Creator Tools"
+tags:
+  - "ai-powered"
+  - "saas"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/vynoa.ai.ico"
+markdown: "## Overview\n\nVynoa puts video and image models from several companies in one workspace, among them Seedance, Kling, Veo, Wan and Hailuo. Users start from a prompt, an image or reference frames, or pick a ready-made effect. A separate tool makes videos without a presenter on camera.\n\nGeneration uses monthly credits. Billed yearly, Lite is $9.99 a month for 3,000 credits, Pro is $24.99 for 10,000 and Ultra is $79.99 for 30,000. Some models need Pro or Ultra, and the commercial use license starts with Pro.\n\n## Links\n\n- Website: <https://vynoa.ai/>\n- Pricing: <https://vynoa.ai/pricing>\n"
+updated_at: "2026-12-24 09:29"
