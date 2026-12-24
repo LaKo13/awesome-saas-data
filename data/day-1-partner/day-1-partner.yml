@@ -1,0 +1,12 @@
+name: "Day 1 Partner"
+description: "Affiliate tracking for SaaS companies that bill through Stripe, Paddle or Polar, with imports from other affiliate tools, a REST API and an MCP server. Free until $10,000 in monthly recurring revenue, then $49 a month, or self-hosted from the published source code."
+source_url: "https://dayonepartner.com/"
+category: "Affiliate Marketing"
+tags:
+  - "freemium"
+  - "api"
+  - "self-hosted"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/dayonepartner.com.ico"
+markdown: "## Overview\n\nDay 1 Partner runs an affiliate program for a SaaS company, from the first click to the payout. It tracks referrals into Stripe, Paddle or Polar, works out commissions on renewals, upgrades and refunds, flags suspicious signups and gives affiliates their own portal. Payouts are prepared as a file for PayPal, Wise or a bank. Existing programs can be imported from Rewardful, FirstPromoter, Tolt and Dub.\n\nEverything in the dashboard is also available through a REST API and an MCP server, so an AI assistant can set it up and run it.\n\n## Pricing\n\nThe hosted version is free until the customer reaches $10,000 in monthly recurring revenue, then $49 a month. Self-hosting is free. The source code is available under FSL-1.1-ALv2, which turns into Apache 2.0 after two years.\n\n## Links\n\n- Website: <https://dayonepartner.com/>\n- Pricing: <https://dayonepartner.com/pricing>\n- Repository: <https://github.com/Shipper-dot-now/day-one-partner>\n"
+updated_at: "2026-12-24 09:43"
